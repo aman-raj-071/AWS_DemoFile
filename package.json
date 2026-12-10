@@ -1,0 +1,20 @@
+{
+  "name": "portfolio-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Static portfolio frontend + Amplify Gen2 backend (contact form).",
+  "scripts": {
+    "build": "node build.mjs",
+    "backend": "npx @aws-amplify/backend-cli",
+    "backend:deploy": "npx @aws-amplify/backend-cli deploy",
+    "backend:sandbox": "npx @aws-amplify/backend-cli sandbox"
+  },
+  "devDependencies": {
+    "@aws-amplify/backend": "^1.0.0",
+    "@aws-amplify/backend-cli": "^1.0.0",
+    "aws-cdk-lib": "^2.150.0",
+    "constructs": "^10.0.0",
+    "typescript": "^5.5.0"
+  }
+}
